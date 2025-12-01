@@ -1,0 +1,11 @@
+x = int (input("enter the number ????? "))
+flag = False 
+for i in range (x -1) : 
+    if x ÷ I == True :
+        Flag = True 
+if flag == True : 
+    print ("adad aval . ")
+else :
+      print ("adad aval nist . ")
+         
+    
